@@ -2,3 +2,5 @@ Nombre: Cesia Esther Obando Herrera.
 Carrera: Ingeniería en Sistemas.
 Edad: 19 años.
 Fecha: 05/04/2026
+Hobby: Escuchar música y jugar video juegos.
+Meta profesional: Desarrollar páginas webs y aplicaciones útiles.
